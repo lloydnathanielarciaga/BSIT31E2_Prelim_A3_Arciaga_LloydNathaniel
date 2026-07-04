@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HTTP-Server/HTTP_Server.csproj" Id="b9657c5d-4b1a-4f0e-a0bd-760794451f5d" />
+  <Project Path="HttpClientStarter/HttpClientStarter.csproj" />
+</Solution>

@@ -30,14 +30,14 @@ namespace HTTP_Server.Controllers
             .ToArray();
         }
 
-        [HttpPost("(id)")]
-        public IActionResult Post(int id)
+        [HttpPost]
+        public IActionResult Post([FromBody] WeatherForecast forecast)
         {
-            return Ok();
+            return Ok(forecast);
         }
 
         [HttpPut("(id)")]
-        public IActionResult Put(int id)
+        public IActionResult Put([FromBody] WeatherForecast forecast)
         {
             return Ok();
         }

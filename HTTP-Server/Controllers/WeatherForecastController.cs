@@ -18,8 +18,8 @@ namespace HTTP_Server.Controllers
             _logger = logger;
         }
 
-        [HttpPost(Name = "GetWeatherForecast")]
-        public IEnumerable<WeatherForecast> Post()
+        [HttpGet(Name = "GetWeatherForecast")]
+        public IEnumerable<WeatherForecast> Get()
         {
             return Enumerable.Range(1, 5).Select(index => new WeatherForecast
             {
@@ -30,28 +30,22 @@ namespace HTTP_Server.Controllers
             .ToArray();
         }
 
-        [HttpPut(Name = "GetWeatherForecast")]
-        public IEnumerable<WeatherForecast> Put()
+        [HttpPost("(id)")]
+        public IActionResult Post(int id)
         {
-            return Enumerable.Range(1, 5).Select(index => new WeatherForecast
-            {
-                Date = DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
-                TemperatureC = Random.Shared.Next(-20, 55),
-                Summary = Summaries[Random.Shared.Next(Summaries.Length)]
-            })
-            .ToArray();
+            return Ok();
         }
 
-        [HttpDelete(Name = "GetWeatherForecast")]
-        public IEnumerable<WeatherForecast> Delete()
+        [HttpPut("(id)")]
+        public IActionResult Put(int id)
         {
-            return Enumerable.Range(1, 5).Select(index => new WeatherForecast
-            {
-                Date = DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
-                TemperatureC = Random.Shared.Next(-20, 55),
-                Summary = Summaries[Random.Shared.Next(Summaries.Length)]
-            })
-            .ToArray();
+            return Ok();
+        }
+
+        [HttpDelete("(id)")]
+        public IActionResult Delete(int id)
+        {
+            return Ok();
         }
 
     }

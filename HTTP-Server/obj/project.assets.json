@@ -453,11 +453,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\Arciaga - HTTP\\HTTP-Server\\HTTP-Server.csproj",
-      "projectName": "HTTP-Server",
-      "projectPath": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\Arciaga - HTTP\\HTTP-Server\\HTTP-Server.csproj",
+      "projectUniqueName": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\TEST\\HttpClientStarter\\HTTP-Server\\HTTP_Server.csproj",
+      "projectName": "HTTP_Server",
+      "projectPath": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\TEST\\HttpClientStarter\\HTTP-Server\\HTTP_Server.csproj",
       "packagesPath": "C:\\Users\\STUDENT\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\Arciaga - HTTP\\HTTP-Server\\obj\\",
+      "outputPath": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\TEST\\HttpClientStarter\\HTTP-Server\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
